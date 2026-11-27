@@ -11,9 +11,10 @@
   <main>
     <h1>Langue / Language</h1>
     <!-- Page d'accueil à la racine : un lien vers chaque version du site -->
+    <!-- onclick : le cookie nf_lang mémorise le choix, Netlify l'utilise pour la redirection de / -->
     <ul>
-      <li><a href="/fr/" hreflang="fr" lang="fr">Accueil en français</a></li>
-      <li><a href="/en/" hreflang="en" lang="en">Home in english</a></li>
+      <li><a href="/fr/" hreflang="fr" lang="fr" onclick="document.cookie = 'nf_lang=fr; path=/; SameSite=Strict'">Accueil en français</a></li>
+      <li><a href="/en/" hreflang="en" lang="en" onclick="document.cookie = 'nf_lang=en; path=/; SameSite=Strict'">Home in english</a></li>
     </ul>
   </main>
 </body>
