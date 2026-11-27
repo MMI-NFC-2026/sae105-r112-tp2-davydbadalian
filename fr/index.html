@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Test de menu</title>
+  <link rel="stylesheet" href="../src/css/styles.css">
+</head>
+
+<body>
+  <header class="header header--home">
+
+    <!-- Menu principal -->
+     <!-- Bouton qui ouvre le menu -->
+    <button class="burger" type="button"  popovertarget="menu"aria-label="Menu">
+      🍔
+    </button>
+<!-- popover  le navigateur l'ouvre et le ferme sans JavaScript -->
+    <nav class="menu" id="menu" popover  aria-label="Main menu">
+      <!-- Bouton de fermeture : popovertargetaction="hide" ferme seulement le menu.
+       autofocus : le focus va sur ce bouton à l'ouverture -->
+      <button class="menu__close burger burger--close"
+       type="button"
+       popovertarget= "menu" 
+       popovertargetaction="hide" 
+       aria-label="Close the menu"
+       autofocus>
+        🍔
+      </button>
+      <ul class="menu__list">
+        <!-- Liens relatifs : index.html est dans fr/, cats/ et dogs/ sont à côté, donc pas de ../ -->
+        <li class="menu__item"><a class="menu__link" href="cats/index.html">Les chats</a>
+          <ul>
+            <li><a href="cats/chat-1.html">chat 1</a></li>
+            <li><a href="cats/chat-2.html">chat 2</a></li>
+          </ul>
+        </li>
+        <li class="menu__item"><a class="menu__link" href="dogs/index.html">Les chiens</a>
+          <ul>
+            <li><a href="dogs/chien-1.html">chien 1</a></li>
+            <li><a href="dogs/chien-2.html">chien 2</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+    <!-- Fin du menu principal -->
+    <!-- Lien vers la même page en anglais, le cookie nf_lang mémorise le choix -->
+    <a class="lang-switch" href="../en/index.html" hreflang="en" lang="en" onclick="document.cookie = 'nf_lang=en; path=/; SameSite=Strict'">English</a>
+  </header>
+
+  <!-- Contenu principal de la page -->
+  <main>
+    <h1>Test de menu</h1>
+    <p>
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Veniam fugit maiores accusamus quisquam ad veritatis
+      officiis numquam ex rem porro, amet sapiente eaque. Rerum excepturi eaque atque ipsa quos mollitia.
+    </p>
+  </main>
+  <!-- Fin du contenu principal -->
+
+</body>
+
+</html>
